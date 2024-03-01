@@ -22,4 +22,4 @@ Once it gets the data (either from cache or from api rest response), it sets the
 This is the main "view" class that provides the WordPress-like API to `get` data bits or to `echo` data as the partner functions (e.g. `get_the_day` and `the_day`).
 
 ## `class-bootstrap-icons` | View Helper
-
+Provides some predefined weather SVGs and a simple API (`get_the_icon` and `the_icon`) to return them based on a passed [weather conditions string](https://openweathermap.org/weather-conditions)
