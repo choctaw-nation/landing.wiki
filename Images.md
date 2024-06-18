@@ -3,10 +3,10 @@
 All photos should be rendered at 72dpi and as jpg/webp files.
 
 ## Square Ratio:
-- Two Col Image: 1392px
-- Card Images: 1038px (https://choctawlanding.com/stay#featured-amenities)
-- Eat Drink Swiper: 1594px (https://choctawlanding.com/eat-drink/#containers)
-- Room Gallery Swiper: 2200px (https://choctawlanding.com/stay#rooms)
+- Two Col Image: 1392px || 'two-col'
+- [Card Images](https://choctawlanding.com/stay#featured-amenities): 1038px  || 'card'
+- [Eat Drink Swiper](https://choctawlanding.com/eat-drink/#containers): 1594px || 'container-swiper'
+- [Room Gallery Swiper](https://choctawlanding.com/stay#rooms): 2200px || 'rooms-gallery-thumb'
 
 ---
 
