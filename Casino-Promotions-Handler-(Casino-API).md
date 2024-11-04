@@ -3,7 +3,7 @@ The Casino `Promotions_Handler` is our first usage of federated content!
 
 We're hitting the casino site with specific locations ("Hochatown" and "All Locations") to pull promos for the Hochatown casino to display on the landing site.
 
-The API "model" layer is handled with `inc/class-promotions-handler.php` and displayed with the template part `aside-casino-promotions.php`
+The API "model" layer is handled with `inc/class-promotions-handler.php` and displayed ("view" layer) with the template part `aside-casino-promotions.php`
 
 ## Tech Details Summary
 
