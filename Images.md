@@ -7,7 +7,7 @@ All photos should be rendered at 72dpi and as jpg/webp files.
 - [Card Images](https://choctawlanding.com/stay#featured-amenities): 1038px  || `card`
 - [Eat Drink Swiper](https://choctawlanding.com/eat-drink/#containers): 1594px || `container-swiper`
 - [Room Gallery Swiper](https://choctawlanding.com/stay#rooms): 2200px || `rooms-gallery-thumb`
-- All-Events archive: 828px (to register)
+- All-Events archive: 828px || `events-archive`
 
 ---
 
@@ -19,5 +19,5 @@ All photos should be rendered at 72dpi and as jpg/webp files.
 - Mobile: 1150 x 494 (fallback image)
 
 ## Events Image (9:16)
-- Swiper: 698 x 1242 (to register)
-- Single: 1272 x 1884
+- Swiper: 698 x 1242 || `events-swiper`
+- Single: 1272 x 1884 || `events-single`
